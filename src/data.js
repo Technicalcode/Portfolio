@@ -122,7 +122,7 @@ export const personalData = {
       role: "Web Developer",
       company: "Buzzwork",
       location: "Gurgaon, Haryana",
-      period: "Mar 2025 – Jun 2025",
+      period: "Feb 2024 – April 2024",
       type: "On-site",
       highlights: [
         "Contributed to MERN stack feature development using MongoDB, Express, React and Node.js.",
@@ -135,7 +135,7 @@ export const personalData = {
       role: "Sales Executive",
       company: "Egram (Everest Fleet)",
       location: "Rishikesh, Uttarakhand",
-      period: "Jan 2024 – Jul 2024",
+      period: "June 2024 – Jul 2024",
       type: "Full-time",
       highlights: [
         "Drove B2B/B2C sales of mobility and fleet services.",
@@ -161,7 +161,7 @@ export const personalData = {
       role: "Programming Instructor",
       company: "Self-Employed",
       location: "Rishikesh, Uttarakhand",
-      period: "Oct 2025 – Dec 2025",
+      period: "May 2024 – Dec 2024",
       type: "Mentorship",
       highlights: [
         "Taught C, C++, HTML, CSS and JavaScript to aspiring developers.",
