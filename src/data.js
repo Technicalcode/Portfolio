@@ -19,6 +19,13 @@ import interviewiqCredits from './assets/projects/interviewiq-credits.png';
 import interviewiqHistory from './assets/projects/interviewiq-history.png';
 import interviewiqFooter from './assets/projects/interviewiq-footer.png';
 
+import fitfineHome from './assets/projects/fitfine-home.jpg';
+import fitfineClasses from './assets/projects/fitfine-classes.jpg';
+import fitfineTrainers from './assets/projects/fitfine-trainers.jpg';
+import fitfineStore from './assets/projects/fitfine-store.jpg';
+import fitfineProducts from './assets/projects/fitfine-products.jpg';
+import fitfineHealthPlans from './assets/projects/fitfine-health-plans.jpg';
+
 export const personalData = {
   name: "Aditya",
   title: "Full Stack Developer",
@@ -177,7 +184,8 @@ export const personalData = {
       institution: "TSSC | NCVET, NSQF Level 4",
       period: "Feb 2026",
       score: "Score: 92%",
-      description: "Certified qualification covering cloud infrastructure, deployment models, virtualization, and systems monitoring."
+      description: "Certified qualification covering cloud infrastructure, deployment models, virtualization, and systems monitoring.",
+      certificateUrl: "https://www.linkedin.com/posts/aditya-thakur-6b8970262_cloudcomputing-certification-learningjourney-share-7455978640137281536-k6T7/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAAECSBuwBDs4M2XJuq23xQ2ktGetKFDlOlvo&utm_campaign=copy_link"
     }
   ],
   certifications: [
@@ -254,6 +262,25 @@ export const personalData = {
         { src: interviewiqCredits, label: "Practice Credits & Plans" },
         { src: interviewiqHistory, label: "Interview History & Scores" },
         { src: interviewiqFooter, label: "Platform Overview" }
+      ]
+    },
+    {
+      id: "fit-and-fine",
+      title: "Fit & Fine",
+      subtitle: "Full-stack yoga, fitness & wellness platform",
+      description: "An all-in-one wellness platform featuring yoga and gym class booking, certified trainer discovery, personalized health issue plans, and an integrated fitness equipment & healthy food store.",
+      tags: ["React.js", "Node.js", "Express.js", "MongoDB", "Responsive Design"],
+      liveUrl: "https://fit-and-fine-yoga-web.vercel.app/",
+      githubUrl: "https://github.com/Technicalcode",
+      featured: true,
+      metrics: "Live on Vercel with trainer booking, health plans & store",
+      images: [
+        { src: fitfineHome, label: "Fit & Fine Home" },
+        { src: fitfineClasses, label: "Wellness Classes & Programs" },
+        { src: fitfineTrainers, label: "Find Certified Trainers" },
+        { src: fitfineStore, label: "Fitness Equipment Store" },
+        { src: fitfineProducts, label: "Equipment & Gear Catalog" },
+        { src: fitfineHealthPlans, label: "Personalized Health Plans" }
       ]
     }
   ],

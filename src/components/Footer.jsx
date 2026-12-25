@@ -21,7 +21,6 @@ export default function Footer() {
         </div>
 
         <div className="flex items-center gap-6 text-xs text-gray-500">
-          <span>Engineered with React & Tailwind CSS</span>
           <button
             onClick={scrollToTop}
             className="inline-flex items-center gap-1.5 p-2 rounded-full border border-gray-200 text-gray-600 hover:text-indigo-600 hover:border-indigo-200 hover:bg-indigo-50/50 transition-colors"

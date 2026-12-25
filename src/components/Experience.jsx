@@ -326,6 +326,16 @@ export default function Experience() {
                 <p className="text-base sm:text-lg text-indigo-100 font-medium leading-relaxed">
                   Rigorous certified qualification covering Cloud Virtualization, Cloud Security & Compliance, RESTful API Integration, and Distributed Production Deployments.
                 </p>
+
+                <a
+                  href={personalData.education.find((item) => item.id === 'cloud-cert')?.certificateUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-sm font-extrabold active:scale-95 transition-all shadow-md w-fit"
+                >
+                  <span>View Certificate</span>
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
               </div>
 
               {/* Additional Certifications Grid (React JS & UptoSkills) */}

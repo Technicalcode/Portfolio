@@ -202,7 +202,7 @@ export default function Projects() {
         </motion.div>
 
         {/* Projects Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 2xl:gap-10 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 2xl:gap-10 items-stretch">
           {personalData.projects.map((project, index) => (
             <motion.div
               key={project.id}
